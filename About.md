@@ -1,4 +1,3 @@
-## About
 `TextDataMasking` is a simple project for masking confidential data in a RDBMS (Relational Database Management System) while retaining Text formatting such as capitalization style, punctuations, HTML, XML and JSON formatting.
 
 ## What is Data Masking?
